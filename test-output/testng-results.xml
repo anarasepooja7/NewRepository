@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-02T14:31:50 IST" name="Suite" finished-at="2025-08-02T14:33:09 IST" duration-ms="78611">
+    <groups>
+    </groups>
+    <test started-at="2025-08-02T14:31:50 IST" name="Test" finished-at="2025-08-02T14:33:09 IST" duration-ms="78611">
+      <class name="script.OrderFoodItems">
+        <test-method is-config="true" signature="openApp()[pri:0, instance:script.OrderFoodItems@2d3379b4]" started-at="2025-08-02T14:31:50 IST" name="openApp" finished-at="2025-08-02T14:32:04 IST" duration-ms="13658" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openApp -->
+        <test-method signature="orderfooditems()[pri:0, instance:script.OrderFoodItems@2d3379b4]" started-at="2025-08-02T14:32:04 IST" name="orderfooditems" finished-at="2025-08-02T14:33:08 IST" duration-ms="64389" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orderfooditems -->
+        <test-method is-config="true" signature="closeApp()[pri:0, instance:script.OrderFoodItems@2d3379b4]" started-at="2025-08-02T14:33:08 IST" name="closeApp" finished-at="2025-08-02T14:33:09 IST" duration-ms="470" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+      </class> <!-- script.OrderFoodItems -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
